@@ -1,0 +1,6 @@
+{
+  "name": "Spenny",
+  "description": "A sleek, minimal Spotify-style budget tracker featuring live progress wheels, customizable alerts, historical trend charts, and recurring vs variable cost buckets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
